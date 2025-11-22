@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>SweetTreats — Cart</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand"><div class="logo">ST</div><div><h1>SweetTreats</h1></div></div>
+      <nav class="nav"><a href="index.html">Home</a><a href="checkout.html">Checkout</a></nav>
+    </header>
+
+    <h2>Your Cart</h2>
+
+    <div class="card">
+      <table class="table">
+        <thead>
+          <tr><th>Item</th><th>Price</th><th>Qty</th><th>Subtotal</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>6pc Cupcake Box</td>
+            <td>JMD 1200</td>
+            <td>1</td>
+            <td>JMD 1200</td>
+          </tr>
+          <tr>
+            <td>8" Chocolate Cake (Custom)</td>
+            <td>JMD 3500</td>
+            <td>1</td>
+            <td>JMD 3500</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="totals">
+        <div class="box">
+          <div style="color:var(--muted)">Subtotal: <strong>JMD 4700</strong></div>
+          <div style="color:var(--muted)">Tax (10%): <strong>JMD 470</strong></div>
+          <div style="color:var(--muted);margin-top:6px">Delivery fee: <strong>JMD 300</strong></div>
+          <div style="margin-top:8px;font-size:18px">Total: <strong>JMD 5470</strong></div>
+        </div>
+      </div>
+
+      <div style="margin-top:12px">
+        <a href="checkout.html" class="btn">Proceed to Checkout</a>
+        <a href="index.html" class="btn secondary" style="margin-left:8px">Continue shopping</a>
+      </div>
+    </div>
+
+    <footer class="footer">Tip: On checkout you can add delivery date/time and special instructions for decoration.</footer>
+  </div>
+</body>
+</html>

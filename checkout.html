@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>SweetTreats — Checkout</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand"><div class="logo">ST</div><div><h1>SweetTreats</h1></div></div>
+      <nav class="nav"><a href="index.html">Home</a><a href="cart.html">Cart</a></nav>
+    </header>
+
+    <h2>Checkout</h2>
+
+    <div class="form">
+      <form action="invoice.html" method="get">
+        <label for="name">Full name</label>
+        <input id="name" name="name" placeholder="Jane Doe" required>
+
+        <label for="phone">Phone number</label>
+        <input id="phone" name="phone" placeholder="+1 876 000 0000" required>
+
+        <label for="address">Delivery address</label>
+        <input id="address" name="address" placeholder="Street, City" required>
+
+        <label for="date">Delivery date & time</label>
+        <input id="date" name="date" type="datetime-local">
+
+        <label for="notes">Decoration / Special instructions</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="Write cake message, theme, etc."></textarea>
+
+        <label for="amount">Amount to be paid (JMD)</label>
+        <input id="amount" name="amount" value="5470">
+
+        <div style="margin-top:10px">
+          <button class="btn" type="submit">Confirm & Pay</button>
+          <a href="cart.html" class="btn secondary" style="margin-left:8px">Cancel</a>
+        </div>
+      </form>
+    </div>
+
+    <footer class="footer">Payment is simulated for this project. You can add real payment integration later.</footer>
+  </div>
+</body>
+</html>

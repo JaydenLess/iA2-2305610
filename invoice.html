@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>SweetTreats — Invoice</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand"><div class="logo">ST</div><div><h1>SweetTreats</h1></div></div>
+      <nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a></nav>
+    </header>
+
+    <h2>Invoice</h2>
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <strong>Invoice #:</strong> 2025-0001<br>
+          <strong>Order date:</strong> <!-- static for assignment --> 2025-11-16
+        </div>
+        <div style="text-align:right;color:var(--muted)">
+          <div>SweetTreats</div>
+          <div>student@example.edu</div>
+        </div>
+      </div>
+
+      <hr style="border:none;border-top:1px dashed rgba(255,255,255,0.05);margin:12px 0">
+
+      <table class="table">
+        <thead>
+          <tr><th>Item</th><th>Price</th><th>Qty</th><th>Subtotal</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>6pc Cupcake Box</td><td>JMD 1200</td><td>1</td><td>JMD 1200</td></tr>
+          <tr><td>8" Chocolate Cake</td><td>JMD 3500</td><td>1</td><td>JMD 3500</td></tr>
+        </tbody>
+      </table>
+
+      <div class="totals">
+        <div class="box">
+          <div style="color:var(--muted)">Subtotal: <strong>JMD 4700</strong></div>
+          <div style="color:var(--muted)">Tax (10%): <strong>JMD 470</strong></div>
+          <div style="color:var(--muted)">Delivery fee: <strong>JMD 300</strong></div>
+          <div style="margin-top:8px;font-size:18px">Total: <strong>JMD 5470</strong></div>
+        </div>
+      </div>
+
+      <p style="color:var(--muted);margin-top:12px">Thank you for your order! Expect delivery at the provided address on your selected date. For questions contact <a href="#" style="color:var(--muted)">JaydenRless@utech.edu.jm</a>.</p>
+    </div>
+
+    <div style="margin-top:12px">
+      <a class="btn" href="index.html">Back to Home</a>
+      <a class="btn secondary" href="cart.html" style="margin-left:8px">Back to Cart</a>
+    </div>
+
+    <footer class="footer">Document created for Module: CIT2011 • Student: Jayden Less • ID#: Jayden Less</footer>
+  </div>
+</body>
+</html>
